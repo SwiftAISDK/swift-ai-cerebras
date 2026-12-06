@@ -20,7 +20,8 @@
       "Sources/SwiftAICerebras/CerebrasParsing.swift",
       "Sources/SwiftAICerebras/CerebrasProvider.swift",
       "Sources/SwiftAICerebras/CerebrasRequestOptions.swift",
-      "Sources/SwiftAICerebras/CerebrasToolsAndMessages.swift"
+      "Sources/SwiftAICerebras/CerebrasToolsAndMessages.swift",
+      "Sources/SwiftAICerebras/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAICerebrasTests/CerebrasProviderTests.swift",
