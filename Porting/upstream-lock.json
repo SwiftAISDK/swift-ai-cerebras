@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/cerebras",
-      "reviewedVersion": "3.0.101",
+      "reviewedVersion": "3.0.106",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.cerebras`, `CerebrasLanguageModel`, `CerebrasProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
+      "evidence": "`AIProviders.cerebras`, `CerebrasLanguageModel`, `CerebrasProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-+iYnJ12PoK5NU8E15o/OPH/+tBzWF4GfFO7QvRLaKa0uiW6ADM6hpI7UjgMrE7qg/7NhLwB7jbRpYGAoU5BvsQ==",
-      "sourceRef": "npm:@ai-sdk/cerebras@3.0.101",
-      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
+      "archiveIntegrity": "sha512-YLf85R6a8Cv9q7KukuARR2CxR9MWqsTmyrLT6eVXTlCMrAGa1HpQYJpePoD7QkwJuRb9wum3goCfAWxfgE0h8g==",
+      "sourceRef": "npm:@ai-sdk/cerebras@3.0.106",
+      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
+      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/cerebras request identity to 3.0.106."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.5.0
+## 1.5.1
 
-- Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/cerebras 3.0.101.
-  Compatibility: Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.6.0 to 1.9.0.
+- Refresh the @ai-sdk/cerebras request identity to 3.0.106.
+  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
