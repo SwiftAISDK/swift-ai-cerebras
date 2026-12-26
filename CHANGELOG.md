@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.5.1
+## 1.5.2
 
-- Refresh the @ai-sdk/cerebras request identity to 3.0.106.
-  Compatibility: The version in the provider User-Agent changes. The request body and public API are unchanged.
+- Refresh @ai-sdk/cerebras request identification.
+  Compatibility: Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0.

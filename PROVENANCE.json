@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-cerebras",
-  "version": "1.5.1",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.5.2",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     },
     {
       "package": "swift-ai-openai-compatible",
-      "from": "1.4.0"
+      "from": "1.5.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Refresh the @ai-sdk/cerebras request identity to 3.0.106.",
-      "compatibility": "The version in the provider User-Agent changes. The request body and public API are unchanged."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh @ai-sdk/cerebras request identification.",
+      "compatibility": "Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-cerebras",
   "upstream": [
     {
       "name": "@ai-sdk/cerebras",
-      "reviewedVersion": "3.0.106",
+      "reviewedVersion": "3.0.113",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.cerebras`, `CerebrasLanguageModel`, `CerebrasProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-cerebras/Porting/map.json and the package test suite. Matching-release comparison for 3.0.106 to 3.0.113.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-YLf85R6a8Cv9q7KukuARR2CxR9MWqsTmyrLT6eVXTlCMrAGa1HpQYJpePoD7QkwJuRb9wum3goCfAWxfgE0h8g==",
-      "sourceRef": "npm:@ai-sdk/cerebras@3.0.106",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-OArsfazKiM1j4matq+dpJFkzN/mjtQbK1XsBk7xQyWWtOplmlTvLpQXLeoXX1EipwFvsVt7Y+qNx5YuKgwvJwg==",
+      "sourceRef": "npm:@ai-sdk/cerebras@3.0.113",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/cerebras request identity to 3.0.106."
+      "contractReview": "Update the request identity. The release changes provider option inference in TypeScript. The native options and the published model entries have the same runtime contract."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -77,7 +77,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-cerebras/Sources/SwiftAICerebras/CerebrasProvider.swift",
-      "sha256": "0f00db04de7a101a4f232fa80cef2b747871d2dd9901c84d64ae5bf21c4a930d"
+      "sha256": "d39bd8cab3a0932408ffbc45a91fc02dde55f2838761322a67bf5c4bbcd7852f"
     },
     {
       "canonicalPath": "Packages/swift-ai-cerebras/Sources/SwiftAICerebras/CerebrasRequestOptions.swift",
@@ -93,7 +93,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-cerebras/Tests/SwiftAICerebrasTests/CerebrasProviderTests.swift",
-      "sha256": "2464b8e412870de9480e649d452fa3cc5b5330f24cbfe092329e124d68f1210f"
+      "sha256": "17a72d86b06e39a9d48f61bba8a80ba4c368edc8cef4643a60c623595ab1b25f"
     },
     {
       "canonicalPath": "Packages/swift-ai-cerebras/Tests/SwiftAICerebrasTests/CerebrasUpstreamFixtures.swift",

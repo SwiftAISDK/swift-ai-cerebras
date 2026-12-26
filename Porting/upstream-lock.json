@@ -3,19 +3,19 @@
   "packages": [
     {
       "name": "@ai-sdk/cerebras",
-      "reviewedVersion": "3.0.106",
+      "reviewedVersion": "3.0.113",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.cerebras`, `CerebrasLanguageModel`, `CerebrasProviderTests.swift`; 2026-12-13 delta: Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-cerebras/Porting/map.json and the package test suite. Matching-release comparison for 3.0.106 to 3.0.113.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-YLf85R6a8Cv9q7KukuARR2CxR9MWqsTmyrLT6eVXTlCMrAGa1HpQYJpePoD7QkwJuRb9wum3goCfAWxfgE0h8g==",
-      "sourceRef": "npm:@ai-sdk/cerebras@3.0.106",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-OArsfazKiM1j4matq+dpJFkzN/mjtQbK1XsBk7xQyWWtOplmlTvLpQXLeoXX1EipwFvsVt7Y+qNx5YuKgwvJwg==",
+      "sourceRef": "npm:@ai-sdk/cerebras@3.0.113",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "Published JavaScript is identical after normalizing the package version. Refresh the @ai-sdk/cerebras request identity to 3.0.106."
+      "contractReview": "Update the request identity. The release changes provider option inference in TypeScript. The native options and the published model entries have the same runtime contract."
     }
   ]
 }
